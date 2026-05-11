@@ -41,6 +41,7 @@ The lab includes:
 | Client-1 | Domain Joined Windows 10 Client |
 | Virtual Network | Internal communication between systems |
 | DNS | Managed through Domain Controller |
+<img width="484" height="423" alt="2026-05-04_19-21-37" src="https://github.com/user-attachments/assets/2ac84599-5d76-4253-8de3-9f66e2d9db29" />
 
 ---
 
@@ -88,6 +89,7 @@ mydomain.com
 ping <DC-1 private IP>
 ipconfig /all
 ```
+<img width="433" height="283" alt="2026-05-04_19-15-55" src="https://github.com/user-attachments/assets/7455ced5-c4fc-49e1-b736-f31c357bc39e" />
 
 ---
 
