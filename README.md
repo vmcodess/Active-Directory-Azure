@@ -200,13 +200,13 @@ This lab demonstrated:
 # Screenshots
 
 ## Azure Virtual Machines
-(Add screenshot here)
+<img width="516" height="93" alt="2026-05-11_21-17-18" src="https://github.com/user-attachments/assets/f05e3ace-a0f8-46bd-8466-0f099cf3cef6" />
 
 ## Active Directory Users and Computers
 (Add screenshot here)
 
 ## Domain Join Confirmation
-(Add screenshot here)
+<img width="693" height="505" alt="2026-05-11_21-33-31" src="https://github.com/user-attachments/assets/4dae2acf-791f-44eb-b950-1952d4f66dd2" />
 
 ## PowerShell User Creation
 (Add screenshot here)
