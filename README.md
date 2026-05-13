@@ -215,7 +215,8 @@ This lab demonstrated:
 (Add screenshot here)
 
 ## Shared Folder Permissions
-(Add screenshot here)
+<img width="788" height="341" alt="networkfileshare" src="https://github.com/user-attachments/assets/709cd23c-8554-4ce2-8570-7a556b5ace1e" />
+
 
 ---
 
