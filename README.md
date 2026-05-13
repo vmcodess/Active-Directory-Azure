@@ -209,7 +209,7 @@ This lab demonstrated:
 <img width="693" height="505" alt="2026-05-11_21-33-31" src="https://github.com/user-attachments/assets/4dae2acf-791f-44eb-b950-1952d4f66dd2" />
 
 ## PowerShell User Creation
-(Add screenshot here)
+<img width="770" height="804" alt="createUsers" src="https://github.com/user-attachments/assets/b0c7e6b6-690f-47e1-8f2a-98488a3ba9d5" />
 
 ## Group Policy Configuration
 (Add screenshot here)
